@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Full Page Screenshot</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="head">
+      <span class="brand">Cleanor</span>
+      <span class="sub">Screenshot</span>
+    </header>
+
+    <main class="body">
+      <button class="cap primary" data-act="cap-full" type="button">
+        <span class="cap-title">Full page</span>
+        <span class="cap-note">Scrolls and stitches the whole page</span>
+      </button>
+      <button class="cap" data-act="cap-visible" type="button">
+        <span class="cap-title">Visible area</span>
+        <span class="cap-note">What you can see right now</span>
+      </button>
+      <button class="cap" data-act="cap-region" type="button">
+        <span class="cap-title">Select region</span>
+        <span class="cap-note">Drag a box, Esc to cancel</span>
+      </button>
+
+      <label class="opt">
+        <input id="subfolder" type="checkbox" checked />
+        <span>Save into a <code>Cleanor</code> folder</span>
+      </label>
+
+      <p class="privacy">Captures never leave your device. No account, no watermark.</p>
+    </main>
+
+    <footer class="foot">
+      <a id="site" href="#" target="_blank" rel="noopener">Open the full image toolkit &rarr;</a>
+    </footer>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
