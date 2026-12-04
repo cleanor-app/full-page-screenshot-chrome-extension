@@ -1,0 +1,11 @@
+# Secrets & signing keys / OS junk
+.env
+.env.local
+.env.*.local
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+.DS_Store
+node_modules/
